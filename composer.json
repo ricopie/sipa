@@ -1,0 +1,39 @@
+{
+  "name": "ricopie/sipa",
+  "description": "Core bussiness of SIPA with Agnostic Framework"
+  "type": "library",
+  "authors": [
+    {
+      "name": "Ricopie"
+    }
+  ],
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.0",
+    "phpunit/phpunit": "^11.5.50 || ^12.5.8 || ^13.0.3",
+    "rector/rector": "^2.3",
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "autoload": {
+    "psr-4": {
+      "Ricopie\\Sipa\\Domain\\": "src/Domain/",
+      "Ricopie\\Sipa\\Application\\": "src/Application/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Ricopie\\Sipa\\Tests\\": "tests/"
+    }
+  }
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0.x-dev"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+  }
+}
